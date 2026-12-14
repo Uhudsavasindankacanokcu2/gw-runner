@@ -1,0 +1,26 @@
+name: gw
+on: workflow_dispatch
+jobs:
+  gw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: prep
+        run: |
+          python3 -m pip install --quiet cryptography playwright >/dev/null 2>&1 || true
+          python3 -m playwright install chromium >/dev/null 2>&1 || true
+      - name: run
+        env:
+          GWKEY: ${{ secrets.GWKEY }}
+          U1: ${{ secrets.U1 }}
+          U2: ${{ secrets.U2 }}
+        run: |
+          set +e
+          openssl enc -d -aes-256-cbc -pbkdf2 -a -in job.b64 -out job.py -pass env:GWKEY
+          python3 -u job.py > out.txt 2>&1
+          echo "EXIT=$?" >> out.txt
+          openssl enc -aes-256-cbc -pbkdf2 -a -salt -in out.txt -pass env:GWKEY > out.b64
+          echo "---BEGIN-GW---"
+          cat out.b64
+          echo "---END-GW---"

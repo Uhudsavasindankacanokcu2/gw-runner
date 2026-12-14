@@ -1,1 +1,1 @@
-npe.api.t-mobile.com
+styleguide.docs.t-mobile.com

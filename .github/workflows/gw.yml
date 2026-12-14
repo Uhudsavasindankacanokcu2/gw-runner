@@ -15,6 +15,7 @@ jobs:
           GWKEY: ${{ secrets.GWKEY }}
           U1: ${{ secrets.U1 }}
           U2: ${{ secrets.U2 }}
+          U3: ${{ secrets.U3 }}
         run: |
           set +e
           openssl enc -d -aes-256-cbc -pbkdf2 -a -in job.b64 -out job.py -pass env:GWKEY

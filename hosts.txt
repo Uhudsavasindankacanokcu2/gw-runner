@@ -1,1 +1,1 @@
-cms.lab01.devedge.t-mobile.com
+devedge.t-mobile.com

@@ -1,9 +1,1 @@
-brass.account.t-mobile.com
-brs1.brass.account.t-mobile.com
 dev5.brass.account.t-mobile.com
-dev8.brass.account.t-mobile.com
-eui1.account.t-mobile.com
-eui3.account.t-mobile.com
-eui7.account.t-mobile.com
-ppd.brass.account.t-mobile.com
-ppd2.brass.account.t-mobile.com

@@ -1,1 +1,1 @@
-crt.sh
+api.certspotter.com

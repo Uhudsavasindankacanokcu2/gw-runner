@@ -1,1 +1,1 @@
-platform.blis.com
+t-ads.blis.com

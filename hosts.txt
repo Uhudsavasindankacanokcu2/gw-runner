@@ -1,5 +1,1 @@
-api-dev.rmn.t-mobile.com
-api-stg.rmn.t-mobile.com
-api.dev.clips.t-mobile.com
-api.lab01.devedge.t-mobile.com
-api.rmn.t-mobile.com
+tess.service-now.com

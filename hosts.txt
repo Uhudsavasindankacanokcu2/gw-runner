@@ -1,4 +1,1 @@
-digits.t-mobile.com
-tfb.t-mobile.com
-www.metrobyt-mobile.com
-api.vistarmedia.com
+account.business.t-mobile.com

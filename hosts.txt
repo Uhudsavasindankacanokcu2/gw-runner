@@ -1,2 +1,2 @@
 tfb.t-mobile.com
-api.vistarmedia.com
+syncup-admin.t-mobile.com

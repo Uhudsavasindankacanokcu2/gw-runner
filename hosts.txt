@@ -1,3 +1,2 @@
 sfleet.cortexpowered.com
-staging-trafficking.vistarmedia.com
-syncup-platform-dev.t-mobile.com
+tfb.t-mobile.com

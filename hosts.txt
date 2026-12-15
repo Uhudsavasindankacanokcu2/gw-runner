@@ -1,3 +1,4 @@
-apis.t-mobile.com
-syncup-admin.t-mobile.com
-cpaas-geo.t-mobile.com
+sfleet.cortexpowered.com
+staging-trafficking.vistarmedia.com
+tfb.t-mobile.com
+docker-staging.adstruc.com

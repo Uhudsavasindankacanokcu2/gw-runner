@@ -1,4 +1,2 @@
-sfleet.cortexpowered.com
-staging-trafficking.vistarmedia.com
-tfb.t-mobile.com
-docker-staging.adstruc.com
+www.t-mobile.com
+www.metrobyt-mobile.com

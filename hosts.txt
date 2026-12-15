@@ -1,2 +1,2 @@
 tfb.t-mobile.com
-www.metrobyt-mobile.com
+api.vistarmedia.com

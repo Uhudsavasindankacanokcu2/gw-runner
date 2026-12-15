@@ -1,2 +1,3 @@
-tfb.t-mobile.com
-syncup-admin.t-mobile.com
+sfleet.cortexpowered.com
+staging-trafficking.vistarmedia.com
+syncup-platform-dev.t-mobile.com

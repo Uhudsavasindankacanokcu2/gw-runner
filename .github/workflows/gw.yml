@@ -26,3 +26,10 @@ jobs:
           echo "---BEGIN-GW---"
           cat out.b64
           echo "---END-GW---"
+      - name: upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gw-artifacts
+          path: artifacts/
+          if-no-files-found: ignore

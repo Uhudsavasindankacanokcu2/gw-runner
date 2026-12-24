@@ -1,0 +1,25 @@
+name: f1-liveness
+on: workflow_dispatch
+jobs:
+  f1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: prep
+        run: |
+          python3 -m pip install --quiet cryptography playwright >/dev/null 2>&1 || true
+          python3 -m playwright install chromium >/dev/null 2>&1 || true
+      - name: run
+        run: |
+          set +e
+          python3 -u f1_liveness.py > out.txt 2>&1
+          echo "EXIT=$?" >> out.txt
+          cat out.txt
+      - name: upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: f1-liveness-artifacts
+          path: artifacts/
+          if-no-files-found: ignore
